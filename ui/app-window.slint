@@ -2,10 +2,9 @@ import { VerticalBox } from "std-widgets.slint";
 import { CalcButton } from "button.slint";
 
 export component AppWindow inherits Window {
-    in-out property <int> count: 0;
-    in-out property <string> text: "";
-    in-out property <string> prev_text: "";
-    in-out property <string> op: "";
+    in property <string> text: "";
+    in property <string> prev_text: "";
+    in property <string> op: "";
     callback number-pressed(number: string);
     callback operator-pressed(char: string);
     callback decimal-pressed();
@@ -15,7 +14,7 @@ export component AppWindow inherits Window {
     callback reset-pressed();
 
     title: "Calculator";
-    background: #353637;
+    background: #2d2e2e;
     min-width: 250px;
     min-height: 400px;
     preferred-width: 300px;
@@ -51,11 +50,13 @@ export component AppWindow inherits Window {
 
                 CalcButton {
                     text: "AC";
+                    variant: secondary;
                     clicked => { root.reset-pressed() }
                 }
 
                 CalcButton {
                     text: "+/-";
+                    variant: secondary;
                     clicked => {
                         root.sign-toggle-pressed();
                     }
@@ -63,6 +64,7 @@ export component AppWindow inherits Window {
 
                 CalcButton {
                     text: "π";
+                    variant: secondary;
                     clicked => { root.pi-pressed(); }
                 }
 

@@ -12,12 +12,12 @@ export component CalcButton inherits Rectangle {
 
     border-radius: root.radius;
     background: root.variant == ButtonVariant.number ?
-        (touch.pressed ? #252525 : (touch.has-hover ? #2a2a2a : #535454)) :
+        (touch.pressed ? #333434 : (touch.has-hover ? #434444 : #535454)) :
         root.variant == ButtonVariant.secondary ?
-        (touch.pressed ? #252525 : (touch.has-hover ? #2a2a2a : #474849)) :
-        (touch.pressed ? #252525 : (touch.has-hover ? #2a2a2a : #ff9f09));
+        (touch.pressed ? #2b2c2c : (touch.has-hover ? #353636 : #404141)) :
+        (touch.pressed ? #c57a03 : (touch.has-hover ? #ee9506 : #ff9f09));
     border-width: 0.5px;
-    border-color: #252525;
+    border-color: #333333;
     min-width: 0px;
     preferred-width: 0px;
     min-height: 0px;
